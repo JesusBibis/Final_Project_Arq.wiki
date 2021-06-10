@@ -24,3 +24,22 @@ Usando los elementos analizados a lo largo del semestre, se debe diseñar un sis
 * Todos los valores son publicados en una aplicación dentro de WIA (wia.io) y se actualizan cada 10 segundos en algún elemento gráfico que prefiera (gráfica, tabla, letrero, etc.).
 * La documentación del proyecto se deberá hacer en github. Deberán agregar videos demostrativos y una buena descripción de los códigos empleados, así como un diagrama de conexiones, secuencia de configuración y guía de uso.
 
+Hardware
+
+* Raspberry Pi 3
+* Sensor DTH11
+* Acelerómetro MPU6050
+* Arduino Uno 
+* Pantalla Oled
+ 
+Software
+
+* Python
+* PyQt5
+* Unidots 
+
+Codigo
+
+* Python
+* PyQt
+
