@@ -47,7 +47,7 @@ Los diagramas se anexaran en la sección de código
 
 ### Enlace a los videos
 
-www
+https://drive.google.com/drive/folders/1FXnE4ru_8Sk1QTbvB6Wq0fjgN7-4QUNT?usp=sharing
 
 ## Conclusión
 
