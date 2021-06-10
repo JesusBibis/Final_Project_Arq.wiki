@@ -1,20 +1,20 @@
-Instituto Tecnológico y de Estudios Superiores de Monterrey
+ Instituto Tecnológico y de Estudios Superiores de Monterrey
 
-Arquitectura de computadoras
+ Arquitectura de computadoras
 
-Profesor: Dr. Emmanuel Torres Rios
+ Profesor: Dr. Emmanuel Torres Rios
 
-Proyecto Final 
+ Proyecto Final 
 
-Raymundo Ortiz Salazar A01731327 Jesús Flores Bibiano A01327143 Juvenal Rafael Mercado Cano A01730700
+ Raymundo Ortiz Salazar A01731327 Jesús Flores Bibiano A01327143 Juvenal Rafael Mercado Cano A01730700
 
-Introducción 
+## Introducción 
 
 En este proyecto vamos a trabajar con diversos sensores y buscando formas de estar pendientes de la información recibida por medio de múltiples representación graficas que resulten al usuario mas fácil de entender, a su vez permitir que estos sensores tengan un buen funcionamiento y los datos presentados sea lo mas precisos posibles.
 
-Desarrollo
+## Desarrollo
 
-Actividad a desarrollar
+### Actividad a desarrollar
 
 Usando los elementos analizados a lo largo del semestre, se debe diseñar un sistema de monitoreo para alguna aplicación específica (usando raspberry como la computadora del sistema), con las siguientes características:
 
@@ -24,7 +24,7 @@ Usando los elementos analizados a lo largo del semestre, se debe diseñar un sis
 * Todos los valores son publicados en una aplicación dentro de WIA (wia.io) y se actualizan cada 10 segundos en algún elemento gráfico que prefiera (gráfica, tabla, letrero, etc.).
 * La documentación del proyecto se deberá hacer en github. Deberán agregar videos demostrativos y una buena descripción de los códigos empleados, así como un diagrama de conexiones, secuencia de configuración y guía de uso.
 
-Hardware
+### Hardware
 
 * Raspberry Pi 3
 * Sensor DTH11
@@ -32,17 +32,17 @@ Hardware
 * Arduino Uno 
 * Pantalla Oled
  
-Software
+### Software
 
 * Python
 * PyQt5
 * Unidots 
 
-Codigo
+### Codigo
 
 * Python(Revisar en el anexo)
 * PyQt(Revisar en el anexo)
 
-Conclusión
+## Conclusión
 
 Al finalizar este proyecto hemos encontrado muchas dificultades al entrar con diferentes usos de una mismo concepto, al tener que implementar nuevas librerías en la raspberry no hemos encontrado con errores al momento de detallar los lugares donde colocar los documentos necesarios para que funcionara en general, y aun cuando creíamos resolverlo seguía siendo un error, aun cuando todo se pudo resolver de manera satisfactoria al final, no podemos dar cuenta de lo muchos que nos falta por mejorar.
