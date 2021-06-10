@@ -38,10 +38,16 @@ Usando los elementos analizados a lo largo del semestre, se debe diseñar un sis
 * PyQt5
 * Unidots 
 
+Los diagramas se anexaran en la sección de código
+
 ### Codigo
 
 * [Python](https://github.com/JesusBibis/Final_Project_Arq/wiki/Anexo-Codigo-Python)
 * [PyQt](https://github.com/JesusBibis/Final_Project_Arq/wiki/Anexo-Codigo-PyQt)
+
+### Enlace a los videos
+
+www
 
 ## Conclusión
 
