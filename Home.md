@@ -42,3 +42,7 @@ Codigo
 
 * Python(Revisar en el anexo)
 * PyQt(Revisar en el anexo)
+
+Conclusión
+
+Al finalizar este proyecto hemos encontrado muchas dificultades al entrar con diferentes usos de una mismo concepto, al tener que implementar nuevas librerías en la raspberry no hemos encontrado con errores al momento de detallar los lugares donde colocar los documentos necesarios para que funcionara en general, y aun cuando creíamos resolverlo seguía siendo un error, aun cuando todo se pudo resolver de manera satisfactoria al final, no podemos dar cuenta de lo muchos que nos falta por mejorar.
