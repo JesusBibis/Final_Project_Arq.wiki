@@ -40,6 +40,6 @@ Software
 
 Codigo
 
-* Python
-* PyQt
+* Python(Revisar en el anexo)
+* PyQt(Revisar en el anexo)
 
