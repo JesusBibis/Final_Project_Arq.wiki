@@ -40,8 +40,8 @@ Usando los elementos analizados a lo largo del semestre, se debe diseñar un sis
 
 ### Codigo
 
-* Python(Revisar en el anexo)
-* PyQt(Revisar en el anexo)
+* [Python](https://github.com/JesusBibis/Final_Project_Arq/wiki/Anexo-Codigo-Python)
+* [PyQt](https://github.com/JesusBibis/Final_Project_Arq/wiki/Anexo-Codigo-PyQt)
 
 ## Conclusión
 
